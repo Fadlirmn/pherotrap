@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1010832466866",
+    "firebase_url": "https://pherotraps-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pherotraps",
+    "storage_bucket": "pherotraps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010832466866:android:22ec522bb0aef68a03faab",
+        "android_client_info": {
+          "package_name": "com.android.pherotrap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACUxxnndMrehPeytGMmzMFnO45X2Qn0Vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010832466866:android:ad06ad1a1f1c696d03faab",
+        "android_client_info": {
+          "package_name": "com.google.Pherotrap.pherotrap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACUxxnndMrehPeytGMmzMFnO45X2Qn0Vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
